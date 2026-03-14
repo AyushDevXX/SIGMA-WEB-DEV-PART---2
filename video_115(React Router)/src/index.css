@@ -1,0 +1,32 @@
+
+
+*{
+  margin: 0;
+  padding: 0;
+}
+nav{
+  display: flex;
+  border: 2px solid black;
+  margin: 5px;
+  /* justify-content: flex-end; */
+  border-radius: 17px;
+  background-color: black;
+  
+}
+
+a li{
+  color: white;
+}
+
+nav ul{
+  color: white;
+  margin: 20px;
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+}
+
+.red{
+  background-color: red;
+  color: white;
+}

@@ -1,0 +1,28 @@
+body {
+    background-color: rgb(225, 213, 129);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+div>nav,
+div>nav>ul {
+    display: flex;
+}
+
+div>nav>ul {
+    gap: 50px;
+}
+
+div>nav>ul>li {
+    list-style-type: none;
+    font-size: 25px;
+}
+
+nav {
+    background-color: grey;
+    padding: 17px;
+    border: 2px solid black;
+}
